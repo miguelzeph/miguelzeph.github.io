@@ -56,3 +56,15 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
  .hero{grid-template-columns:1fr;padding:56px 0 48px}.avatar{width:120px;height:120px;order:-1}
  .featured{grid-template-columns:1fr}nav ul{gap:14px}nav ul li:nth-child(n+3){display:none}
 }
+.featured.one{grid-template-columns:1fr}
+.featured.one .card{flex-direction:row}
+.featured.one .card img{width:46%;aspect-ratio:16/9;align-self:flex-start;border-bottom:0;border-right:1px solid var(--line)}
+.featured.one .card .body{display:flex;flex-direction:column;justify-content:center;padding:28px}
+@media(max-width:720px){.featured.one .card{flex-direction:column}.featured.one .card img{width:100%;aspect-ratio:16/9;border-right:0;border-bottom:1px solid var(--line)}}
+.jobs{list-style:none}
+.jobs li{display:flex;gap:28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.jobs li:last-child{border:0}
+.jobs .yr{color:var(--accent);font:13px/1.5 ui-monospace,monospace;min-width:64px}
+.jobs h3{font-size:17px;margin-bottom:6px}
+.jobs p{color:var(--muted);font-size:15px}
+.jobs .award{margin-top:8px;color:var(--accent2);font-size:14px}
