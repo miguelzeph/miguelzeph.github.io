@@ -3,8 +3,7 @@ site_name: |
   <hr class="custom-hr">
   <span style="color: #8be9fd;">Data Engineer</span><br>
   <span style="color: #50fa7b;">&</span><br>
-  <span style="color: #ffb86c;">Python Dev</span><br><br>
-  <a href="https://amaralapps.com" target="_blank">🚀<span style="color:rgb(250,100,100);">www.amaralapps.com</span>🚀</a>
+  <span style="color: #ffb86c;">Python Dev</span><br>
 repo_url: https://github.com/miguelzeph/miguelzeph.github.io
 site_url: https://miguelzeph.github.io
 theme:
@@ -72,8 +71,7 @@ nav:
       - "Demon Hunter (Book & mini-game)": projects/yara_demon_hunter.md
       - "End-to-end Pipeline ETL": projects/end-to-end-pipeline-etl.md
       - "COVID-19 Data Dashboard": projects/covid_dashboard.md
-      - "AmaralApps Webpage": projects/amaralapps_webpage.md
-      - "Codename": projects/codename.md
+          - "Codename": projects/codename.md
       - "Minute News": projects/minute_news.md
       - "Data Queue Keeper": projects/data_queue_keeper.md
       - "Train Your Classifier": projects/train_your_classifier.md

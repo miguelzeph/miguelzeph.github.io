@@ -27,8 +27,8 @@
     <div style="text-align: center; font-size: 1.1em;">
         <p>
             <strong>Website:</strong> 
-            <a href="https://amaralapps.com" target="_blank" style="color: #ff79c6; text-decoration: none;">
-                🚀 www.amaralApps.com 🚀
+            <a href="https://hunterplayread.com/?ref=miguelzeph" target="_blank" style="color: #ff79c6; text-decoration: none;">
+                🎮 Hunter Play & Read 📖
             </a>
         </p>
         <p>

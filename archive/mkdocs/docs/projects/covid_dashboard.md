@@ -8,11 +8,11 @@ The project utilizes **Python 3.11**, **Streamlit** for the user interface, Pand
 
 
 <a href="http://covid.amaralapps.com/" target="_blank">
-    <img src="https://img.shields.io/badge/View_Application-28A745?style=for-the-badge&logo=appveyor&logoColor=white" alt="View Application">
+    <img class="off-glb" src="https://img.shields.io/badge/View_Application-28A745?style=for-the-badge&logo=appveyor&logoColor=white" alt="View Application">
 </a>
 
 <a href="https://github.com/miguelzeph/datastormcovid_heroku" target="_blank">
-    <img src="https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white" alt="Explore on GitHub">
+    <img class="off-glb" src="https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white" alt="Explore on GitHub">
 </a>
 
 ---

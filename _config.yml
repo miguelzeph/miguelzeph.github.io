@@ -1,0 +1,8 @@
+title: Miguel Amaral
+description: Data Engineer and Python Developer
+url: https://miguelzeph.github.io
+exclude:
+  - archive
+  - README.md
+  - .vnev
+  - .venv

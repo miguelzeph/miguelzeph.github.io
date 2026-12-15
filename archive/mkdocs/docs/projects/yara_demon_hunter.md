@@ -9,4 +9,4 @@ The project is initially published in Portuguese and English, with the possibili
 <img src="../img/yara_demon_hunter.png" alt="Airflow" width="80%">
 
 
-[![Explore on GitHub](https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/yara-demon-hunter/yara-demon-hunter.github.io)
+<a href="https://github.com/yara-demon-hunter/yara-demon-hunter.github.io" target="_blank"><img class="off-glb" src="https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white" alt="Explore on GitHub"></a>

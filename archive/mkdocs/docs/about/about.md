@@ -2,7 +2,8 @@
 
 Hello! I’m a seasoned **Python Developer** and **Data Engineer** with over 15 years of experience in data science and engineering. My background spans various roles, allowing me to adapt and excel as a **Data Scientist**, **Machine Learning Engineer**, **Software Engineer**, or **Data Analyst**. I have worked on a diverse range of projects throughout my career, which has equipped me with the skills and insights to contribute effectively across different areas.
 
-I’m passionate about continuous learning, teaching, and making impactful contributions to my team. 🚀 For more detailed information about my professional journey and technologies I work with, visit **[AmaralApps.com](https://amaralapps.com)** 🚀
+I’m passionate about continuous learning, teaching, and making impactful contributions to my team.
+
 
 ---
 

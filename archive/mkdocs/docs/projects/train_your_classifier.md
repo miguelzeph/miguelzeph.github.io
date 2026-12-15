@@ -6,7 +6,7 @@ This project provides a simple and effective way to train a machine learning mod
 With the rise of machine learning and deep learning techniques, image classification has become a powerful tool in a variety of fields, including healthcare, security, and entertainment. This project allows you to harness that power by training your own classification model.
 
 
-[![Explore on GitHub](https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/miguelzeph/train-your-classifier)
+<a href="https://github.com/miguelzeph/train-your-classifier" target="_blank"><img class="off-glb" src="https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white" alt="Explore on GitHub"></a>
 
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">

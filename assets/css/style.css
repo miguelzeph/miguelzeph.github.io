@@ -1,0 +1,58 @@
+:root{--bg:#0a0a0b;--panel:#111113;--line:#222226;--text:#e8e8ea;--muted:#8d8d96;--accent:#8be9fd;--accent2:#bd93f9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:rgba(10,10,11,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav .brand{white-space:nowrap;font-weight:600;letter-spacing:.02em}
+nav ul{display:flex;gap:22px;list-style:none;font-size:14px;color:var(--muted)}
+nav ul a:hover{color:var(--text)}
+.hero{padding:96px 0 72px;display:grid;grid-template-columns:1fr 200px;gap:48px;align-items:center}
+.eyebrow{color:var(--accent);font:500 13px/1 ui-monospace,"Fira Code",monospace;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:16px 0;letter-spacing:-.02em}
+h1 span{color:var(--muted)}
+.lead{color:var(--muted);max-width:560px;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{padding:10px 20px;border-radius:8px;border:1px solid var(--line);font-size:14px;font-weight:500;transition:.15s}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--text);color:var(--bg);border-color:var(--text)}
+.btn.primary:hover{background:#fff}
+.avatar{width:200px;height:200px;border-radius:50%;object-fit:cover;border:1px solid var(--line);filter:grayscale(.2)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font:500 13px/1 ui-monospace,"Fira Code",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:32px}
+.featured{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.15s;display:flex;flex-direction:column}
+a.card:hover{border-color:#3a3a40;transform:translateY(-2px)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
+.card .body{padding:20px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:14.5px}
+.tag{display:inline-block;margin-top:12px;color:var(--accent);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:20px}
+.grid .card .body{padding:18px}
+.grid h3{font-size:16px}
+.stack{margin-top:10px;font:12px ui-monospace,"Fira Code",monospace;color:var(--accent2)}
+.sub{color:var(--muted);font-size:14px;margin-top:36px}
+.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.services .card{padding:22px}
+.services h3{font-size:16px;margin-bottom:8px}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px 32px}
+.skills h3{font-size:14px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--muted)}
+.papers{list-style:none}
+.papers li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:18px;font-size:15px}
+.papers li:last-child{border:0}
+.papers .yr{color:var(--accent);font:13px ui-monospace,monospace;min-width:36px;padding-top:2px}
+.papers a:hover{color:var(--accent)}
+.edu{color:var(--muted);margin-bottom:20px;font-size:15px}
+.contact{text-align:center}
+.contact p{color:var(--muted);margin:0 auto 28px;max-width:480px}
+.contact .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:720px){
+ .hero{grid-template-columns:1fr;padding:56px 0 48px}.avatar{width:120px;height:120px;order:-1}
+ .featured{grid-template-columns:1fr}nav ul{gap:14px}nav ul li:nth-child(n+3){display:none}
+}

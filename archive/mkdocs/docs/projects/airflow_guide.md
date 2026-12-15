@@ -6,5 +6,5 @@ This guide helps set up Apache Airflow using Virtualenv, installing dependencies
 <img src="../img/airflow_interface.png" alt="Airflow" width="80%">
 
 
-[![Explore on GitHub](https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/miguelzeph/airflow-pipeline)
+<a href="https://github.com/miguelzeph/airflow-pipeline" target="_blank"><img class="off-glb" src="https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white" alt="Explore on GitHub"></a>
 

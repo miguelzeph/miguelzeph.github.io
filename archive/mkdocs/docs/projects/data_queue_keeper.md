@@ -10,7 +10,7 @@
 
 <img src="../img/rabbitmq_graph.png" alt="RabbitMQ" width="80%">
 
-[![Explore on GitHub](https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/miguelzeph/data_queue_keeper)
+<a href="https://github.com/miguelzeph/data_queue_keeper" target="_blank"><img class="off-glb" src="https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white" alt="Explore on GitHub"></a>
 
 ---
 

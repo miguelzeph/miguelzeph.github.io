@@ -13,11 +13,11 @@ This project demonstrates how to use Flask to build a news website efficiently. 
     - Another web scraping mechanism is employed to use online summarization tools to condense news articles. This is done to reduce processing load on local machines, allowing the use of less powerful hardware for efficient performance.
 
 <a href="https://minutenews.amaralapps.com/" target="_blank">
-    <img src="https://img.shields.io/badge/View_Application-28A745?style=for-the-badge&logo=appveyor&logoColor=white" alt="View Application">
+    <img class="off-glb" src="https://img.shields.io/badge/View_Application-28A745?style=for-the-badge&logo=appveyor&logoColor=white" alt="View Application">
 </a>
 
 <a href="https://github.com/miguelzeph/flask-news" target="_blank">
-    <img src="https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white" alt="Explore on GitHub">
+    <img class="off-glb" src="https://img.shields.io/badge/Explore_on_GitHub-100000?style=for-the-badge&logo=GitHub&logoColor=white" alt="Explore on GitHub">
 </a>
 
 ---

@@ -4,8 +4,6 @@ Hello, and welcome to my portfolio! I’m **Miguel Amaral**, a passionate **Pyth
 
 With a deep understanding of **Linux/Ubuntu**, I specialize in building data pipelines, managing ETL processes, and developing predictive models. My expertise extends across various domains, including **container orchestration**, **API management**, **cloud services**, and **system integration**. I am proficient in **search and information retrieval** techniques, **web scraping**, and **machine learning**—skills honed through years of hands-on experience in diverse projects.
 
-For a deeper dive into my professional journey and technologies I work with, visit 🚀 **[AmaralApps.com](https://amaralapps.com)** 🚀
-
 > 🎮📖 **New:** play free browser games and read my dark fantasy web serial on **[Hunter Play & Read](https://hunterplayread.com/?ref=miguelzeph)** — [see the project page](projects/hunter_play_read.md).
 
 ---
