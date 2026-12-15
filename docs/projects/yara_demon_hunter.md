@@ -1,10 +1,10 @@
-# Yara, Demon Hunter (Book & mini-game)
+# Demon Hunter (Book & mini-game)
 
-Official website and web serial and mini-game for the Yara, Demon Hunter dark fantasy series, released chapter by chapter. Individual books use their own subtitles, such as The Awakening of Vengeance for Book 1.
+Official website and web serial and mini-game for the Demon Hunter dark fantasy series, released chapter by chapter. Individual books use their own subtitles, such as The Awakening of Vengeance for Book 1.
 
 The project is initially published in Portuguese and English, with the possibility of adding more languages in the future.
 
-[⚔️ Yara, Demon Hunter](https://yara-demon-hunter.github.io)
+[⚔️ Demon Hunter](https://yara-demon-hunter.github.io)
 
 <img src="../img/yara_demon_hunter.png" alt="Airflow" width="80%">
 

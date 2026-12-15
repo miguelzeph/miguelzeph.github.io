@@ -6,6 +6,8 @@ With a deep understanding of **Linux/Ubuntu**, I specialize in building data pip
 
 For a deeper dive into my professional journey and technologies I work with, visit 🚀 **[AmaralApps.com](https://amaralapps.com)** 🚀
 
+> 🎮📖 **New:** play free browser games and read my dark fantasy web serial on **[Hunter Play & Read](https://hunterplayread.com/?ref=miguelzeph)** — [see the project page](projects/hunter_play_read.md).
+
 ---
 
 ## What I Offer
