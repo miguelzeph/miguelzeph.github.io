@@ -68,3 +68,4 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 .jobs h3{font-size:17px;margin-bottom:6px}
 .jobs p{color:var(--muted);font-size:15px}
 .jobs .award{margin-top:8px;color:var(--accent2);font-size:14px}
+.grid.games{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
